@@ -33,6 +33,10 @@ This is the second paragraph example.
 ```
 **Example output:**
 
+This is the fist parapraph example.
+
+This is the second paragraph example.
+
 # Headning 1 (h1)
 ## Heaging 2 (h2)
 ### Heading 3 (h3)
